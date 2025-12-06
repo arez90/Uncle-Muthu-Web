@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&display=swap');
+
+body {
+    
+    background-color: #fafafa;
+    font-family: "Spline Sans", sans-serif;
+    color: #777;
+    line-height: 1.7;
+    height: 100vh;
+    width: 100%;
+}
+
+.hubungi {
+    width: 700px;
+    align-items: center;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 600;
+    color: #222;
+}
+
+.display-1 {
+    font-weight: 600;
+}
+
+a {
+    color: #222;
+    text-decoration: none;
+    transition: all 0.4s;
+    font-weight: 600;
+} 
+
+a:hover {
+    color: #1d0fdf;
+}
+
+img {
+    width: 100%;
+}
+
+section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.shadow-on-hover {
+    transition: all 0.2s;
+}
+
+.shadow-on-hover:hover {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 4px;
+    padding: 14px 38px;
+}
+
+.btn-primary{
+    color: #ffffff;
+    background-color: #093CAA;
+}
+.btn-brand {
+    color: #ffffff;
+    font-weight: 500;
+    border-color: #093CAA;
+    background-color: #093CAA;
+    
+}
+
+.btn-brand:hover {
+    border-color: #ECB81D;
+    background-color: #ECB81D;
+    color: #fff;
+}
+
+.bg-cover {
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* SLIDER */
+
+.slide-1 {
+    background: url(../images/Food\ 1.jpg);
+    
+}
+.slide-2 {
+    background: url(../images/pexels-photo-106343.webp);
+}
+.slide-3 {
+    background: url(../images/Makanan-Khas-Daerah-tiap-Provinsi-di-Indonesia-Serta-Daerah-Asalnya.jpg   );
+}
+
+#heroSlider h6::after, 
+#heroSlider h6::before {
+    content: " ";
+    width: 20px;
+    height: 4px;
+    background-color: #ffffff;
+    display: inline-block;
+    margin: 10px;
+    vertical-align: middle;
+}
+
+/* ABOUT */
+#about .divider {
+    width: 60px;
+    height: 2px;
+    display: block;
+    background-color: #093CAA;
+}
+
+/* Text Intro */
+.text-intro {
+    margin-bottom:40px ;
+    text-align: center;
+}
+
+.text-intro p {
+    max-width: 500px;
+    margin: 16px auto 0 auto;
+}
+
+/* Menu */
+#menu .nav-pills .nav-link {
+    background-color: #fafafa;
+    color: #222;
+    border-radius: 5px 5px 0px 0px;
+    
+}
+
+#menu .nav-pills .nav-link:hover {
+    background-color: #fafafa;
+    color: #ECB81D;
+    border-radius: 5px 5px 0px 0px;
+}
+
+/* Menu */
+#menu .nav-pills .nav-link.active {
+    background-color: #093CAA;
+    color: #fff;
+}
+
+.harga {
+    color: #1a0f7d;
+}
+
+/* Bintang */
+
+.ri-star-fill {
+    color: #ffae00;
+}
+.ri-star-half-fill {
+    color: #ffae00;
+}
+
+
+/* Fasilitas */
+.fasilias {
+    border: 2px solid #093CAA; 
+}
+
+
+.fasilitas .icon-fasilitas {
+    width: 80px;
+    height: 80px;
+    background-color: #093CAA;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 28px;
+    display: inline-grid;
+    align-content: center;
+    text-align: center;
+}
+
+/* Ulasan */
+
+#ulasan {
+    background: url(../images/Food\ 1.jpg)
+}
+
+.ulasan img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+}
+
+.ulasan .quotte-icon {
+    font-size: 74px;
+    color: #093CAA;
+    line-height: 1;
+}
+
+.ulasan .stars {
+    color: #ffae00;
+}
+
+.carousel.indicators {
+    margin-bottom: -3rem;
+}
+
+/* footer */
+/* footer {
+    background-color: #1e1e1e;
+    padding-top: 90px;
+    padding-bottom: 30px;
+
+}
+
+.footer-atas {
+    padding-bottom: 20px;
+    padding-top: 50px;
+}
+
+footer p, {
+    color: #ffffff9d;
+}
+
+footer a {
+    color: #fff;
+}
+
+footer a {
+    font-weight: normal;
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+footer img {
+    max-width: 50px;
+}
+
+.footer-bawah {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 1px solid #fff;
+}
+
+.link-sosmed {
+    color: #fafafa;
+} */

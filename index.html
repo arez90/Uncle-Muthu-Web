@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kedai Uncle Muthu</title>
+    <link rel="icon" 
+    type="image/png" 
+    href="assets/images/logonav.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg shadow bg-white py-2 fixed-top">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">
+            <img src="assets/images/logonav.png" style="width: 40px;" alt="">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#heroSlider">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">Tentang</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#fasilitas">Fasilitas</a>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="#ulasan">Ulasan</a>
+              </li>
+             
+            </ul>
+            <a href="kontak.html" class="btn btn-brand">Hubungi Kami</a>
+          </div>
+        </div>
+      </nav>
+
+    <!--CAROUSEL-->
+    <div id="heroSlider" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item text-center bg-cover vh-100 active slide-1">
+          <div class="container h-100 d-flex align-items-center justify-content-center">
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <h6 class="text-white">KEDAI UNCLE MUTHU</h6>
+                <h1 class="display-1 text-white">Menu mewah harga murah</h1>
+                <a href="#menu" class="btn btn-brand">Lihat Menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item text-center bg-cover vh-100 slide-2">
+          <div class="container h-100 d-flex align-items-center justify-content-center"> 
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <h6 class="text-white">KEDAI UNCLE MUTHU</h6>
+                <h1 class="display-1 text-white">Tempat Nongkrong Kekinian</h1>
+                <a href="#menu" class="btn btn-brand">Lihat menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item text-center bg-cover vh-100 slide-3">
+          <div class="container h-100 d-flex align-items-center justify-content-center">
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <h6 class="text-white">KEDAI UNCLE MUTHU</h6>
+                <h1 class="display-1 text-white">Rasakan Kenikmatannya</h1>
+                <a href="#menu" class="btn btn-brand">Lihat menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button"  data-bs-target="#heroSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button"  data-bs-target="#heroSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+          <div class="row gy-4 align-items-center">
+            <div class="col-lg-4 mx-5">
+              <img src="assets/images/ABOUT_IMG.jpg" style="height: 500px; border-radius: 8px;" alt="">
+            </div>
+            <div class="col-lg-5">
+              <h1>Tentang Uncle Muthu</h1>
+              <div class="divider my-4"></div>
+              <p>Kedai Uncle Muthu tempat makan yang menjual berbagai menu makanan berat dan makanan ringan seperti ayam geprek, ayam Spicy, ayam penyet, ayam kremes, pisang goreng, lumpia goreng dan lainnya.</p>
+              <p>
+                Kedai Uncle muthu memiliki menu best seller yaitu ayam geprek dengan ciri khas kedai uncle muthu yaitu pilihan nasi yang bervarian seperti nasi daun jeruk, butter rice dan tutug oncom.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+     <section id="menu">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 text-intro">
+              <h1>Menu Uncle Muthu</h1>
+              <p>Kami memiliki banyak varian menu, mulai dari makanan berat, makanan ringan dan minuman segar.</p>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <ul class="nav nav-pills mb- justify-content-center" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-semua-tab" data-bs-toggle="pill" data-bs-target="#pills-semua" type="button" role="tab" aria-controls="pills-semua" aria-selected="true">Semua</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-ayam-tab" data-bs-toggle="pill" data-bs-target="#pills-ayam" type="button" role="tab" aria-controls="pills-ayam" aria-selected="true">Ayam</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-pisang-tab" data-bs-toggle="pill" data-bs-target="#pills-pisang" type="button" role="tab" aria-controls="pills-pisang" aria-selected="true">Pisang</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-lumpia-tab" data-bs-toggle="pill" data-bs-target="#pills-lumpia" type="button" role="tab" aria-controls="pills-lumpia" aria-selected="true">Lumpia</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-minuman-tab" data-bs-toggle="pill" data-bs-target="#pills-minuman" type="button" role="tab" aria-controls="pills-minuman" aria-selected="true">Minuman</button>
+            </li>
+          </ul>
+          <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane fade show active" id="pills-semua" role="tabpanel" aria-labelledby="pills-semua-tab" tabindex="0">
+              <div class="row gy-4">
+                <h4>Semua Menu</h4>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan3.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 8.000</p>
+                        <h5 class="mt-1 my-2"><a href="https://www.instagram.com/p/DBVuzOiSnMl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Ayam Spicy</a></h5>
+                        <p class="small">Ayam goreng tepung dilumurui dengan saus pedas</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan1.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 8.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Ayam Kremes</a></h5>
+                        <p class="small">Ayam goreng rempah ditaburi kremesan crispy</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan2.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Ayam Penyet</a></h5>
+                        <p class="small">Ayam goreng dengan sambal penyet yang pedas nagih</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan5.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Greentea</a></h5>
+                        <p class="small">Hihang Hoheng crispy dengan saus greentea</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan4.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Choco Crunchy</a></h5>
+                        <p class="small">Lumpia lumer dengan toping choco crunchy</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman1.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 3.500</p>
+                        <h5 class="mt-1 my-2"><a href="#">Es Teh Jumbo</a></h5>
+                        <p class="small">Minuman teh dingin dan segar dengan porsi jumbo</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman2.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="https://www.instagram.com/p/DBN72VcSApo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Ebicidi</a></h5>
+                        <p class="small">Es campur dengan aneka topping yang manis dan segar</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman3.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 4.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Nutrisari</a></h5>
+                        <p class="small">rasanya kek enak gitu kek manis gitu kek kurang tapi enak</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade show" id="pills-ayam" role="tabpanel" aria-labelledby="pills-ayam-tab" tabindex="0">
+              <div class="row gy-4">
+                <h4>Ayam Unlce Muthu</h4>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan3.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 8.000</p>
+                        <h5 class="mt-1 my-2"><a href="https://www.instagram.com/p/DBVuzOiSnMl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Ayam Spicy</a></h5>
+                        <p class="small">Ayam goreng tepung dilumurui dengan saus pedas</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan1.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 8.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Ayam Kremes</a></h5>
+                        <p class="small">Ayam goreng rempah  ditaburi kremesan crispy</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan2.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Ayam Penyet</a></h5>
+                        <p class="small">Ayam goreng dengan sambal penyet yang pedas nagih</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade show" id="pills-pisang" role="tabpanel" aria-labelledby="pills-pisang-tab" tabindex="0">
+              <div class="row gy-4">
+                <h4>Hihang Hoheng</h4>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan5.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Greentea</a></h5>
+                        <p class="small">Hihang Hoheng crispy dengan saus greentea</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade show" id="pills-lumpia" role="tabpanel" aria-labelledby="pills-lumpia-tab" tabindex="0">
+              <div class="row gy-4">
+                <h4>Lumpia Lumer</h4>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/makanan4.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Choco Crunchy</a></h5>
+                        <p class="small">Lumpia lumer dengan toping choco crunchy</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade show" id="pills-minuman" role="tabpanel" aria-labelledby="pills-minuman-tab" tabindex="0">
+              <div class="row gy-4">
+                <h4>Minuman Segar</h4>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman1.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 3.500</p>
+                        <h5 class="mt-1 my-2"><a href="#">Es Teh Jumbo</a></h5>
+                        <p class="small">Minuman teh dingin dan segar dengan porsi jumbo</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman2.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 7.000</p>
+                        <h5 class="mt-1 my-2"><a href="https://www.instagram.com/p/DBN72VcSApo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Ebicidi</a></h5>
+                        <p class="small">Es campur dengan aneka toping yang manis dan segar</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                  <div class="menu-item bg-white shadow-on-hover">
+                    <img src="assets/images/minuman3.jpg" alt="">
+                    <div class="menu-item-content p-4">
+                      <div>
+                        <span class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </span>
+                        <span>(4.5)</span>
+                        <p class="harga">Rp 4.000</p>
+                        <h5 class="mt-1 my-2"><a href="#">Nutrisari</a></h5>
+                        <p class="small">rasanya kek enak gitu kek manis gitu kek kurang tapi enak</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+     </section>
+
+
+     <!-- Fasilitas -->
+      <section id="fasilitas" class="bg-cover">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 text-intro">
+              <h1 class=>Fasilitas Yang Didapat</h1>
+              <p class=>Berikut adalah berbagai fasilitas yang pasti akan kalian dapatkan di kedai uncle muthu.</p>
+            </div>
+          </div>
+          <div class="row gy-4 justify-content-center">
+            <div class="col-lg-3 col-sm-6 mx-3 bg-white shadow">
+              <div class="fasilitas p-4 text-center">
+                <div class="icon-fasilitas">
+                  <i class="ri-store-3-fill"></i>
+                </div>
+                <h4 class=" mt-4 mb-2">Tempat Nyaman</h4>
+                <p class=>Konsep outdoor dengan tempat yang luas dan dengan tema kekinian </p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 mx-3 bg-white shadow">
+              <div class="fasilitas p-4 text-center">
+                <div class="icon-fasilitas">
+                  <i class="ri-user-heart-fill"></i>
+                </div>
+                <h4 class=" mt-4 mb-2">Staff Ramah</h4>
+                <p class="">Staff kami siap melayani semua pelanggan dengan ramah </p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 mx-3 bg-white shadow">
+              <div class="fasilitas p-4 text-center">
+                <div class="icon-fasilitas">
+                  <i class="ri-parking-box-fill"></i>
+                </div>
+                <h4 class=" mt-4 mb-2">Parkir Luas</h4>
+                <p class="">Parkiran kami bisa untuk motor dan mobil dan pastinya GRATIS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ulasan -->
+       <section id="ulasan" class="bg-cover">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 text-intro">
+              <h1 class="text-white">Ulasan Teman Uncle</h1>
+              <p class="text-white">Berikut beberapa ulasan dari teman uncle yang sudah mencoba berbagai produk kami.</p>
+            </div>
+          </div>
+
+          <div id="carouselUlasan" class="carousel slide">
+            <div class="carousel-indicators" style="margin-bottom: -3rem;">
+              <button type="button" data-bs-target="#carouselUlasan" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselUlasan" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselUlasan" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8">
+                    <div class="ulasan bg-white p-5 text-center">
+                      <div class="quote-icon"><i class="ri-double-quotes-l"></i></div>
+                      <p class="mb-0">Tempatnya nyaman buat nongkrong bareng temen-temen kampus, makanannya juga enak enak terutama buat nasinya karena tambah 1000 aja bisa ambil nasi se mejikom.</p>
+                      <div class="person mt-4">
+                        <img src="assets/images/ulassan1.jpg" alt="">
+                        <h4 class="mb-0 mt-2">Izza Wibowo</h4>
+                        <div class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8">
+                    <div class="ulasan bg-white p-5 text-center">
+                      <div class="quote-icon"><i class="ri-double-quotes-l"></i></div>
+                      <p class="mb-0">Es ebicidinya favorit gak ada di tempat lain, pokoknya best deh kedai uncle muthu, ayam kremes nya juga aku suka banget rasanya rich banget full of flavour.</p>
+                      <div class="person mt-4">
+                        <img src="assets/images/ulassan2.jpg" alt="">
+                        <h4 class="mb-0 mt-2">Alexander Rizel</h4>
+                        <div class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="row justify-content-center">
+                  <div class="col-lg-8">
+                    <div class="ulasan bg-white p-5 text-center">
+                      <div class="quote-icon"><i class="ri-double-quotes-l"></i></div>
+                      <p class="mb-0">Cocok banget sih buat anak kampus yang suka nugas, selain deket sama kampus tempatnya juga nyaman luas banget dan pelayannya juga ramah-ramah.</p>
+                      <div class="person mt-4">
+                        <img src="assets/images/ulassan3.jpg" alt="">
+                        <h4 class="mb-0 mt-2">Jelita Harapan</h4>
+                        <div class="stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        <i class="ri-star-line"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselUlasan" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselUlasan" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+
+          </div>
+
+        </div>
+       </section>
+
+       <!-- <section class="footer">
+        <div class="footer-content">
+          <img src="assets/images/logonav.png" alt="">
+          <p>Kedai Uncle Muthu, tempat makan modern dan kekinian dengan fasilitas lengkap dan pelayanan ramah</p>
+
+          <div class="icons">
+            <a href="https://www.instagram.com/kedai__unclemuthu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="ri-instagram-fill"></i></a>
+            <a href="http://www.youtube.com/@KedaiUncleMuthu"><i class="ri-youtube-fill"></i></a>
+            <a href="https://www.tiktok.com/@kedaiunclemuthu_?is_from_webapp=1&sender_device=pc"><i class="ri-tiktok-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-content">
+          <h4>HUBUNGI KAMI</h4>
+          <li><a href=""></a>+62 8810 2388 6476</li>
+          <li><a href=""></a>unclemuthukedai@gmail.com</li>
+          <li><a href=""></a>Jl. Peta (arah unper), Kota Tasikmalaya.</li>
+        </div>
+        <div class="footer-content">
+          <h4>BUKA SETIAP HARI</h4>
+          <li><a href=""></a>Pukul 07.00 - 21.00 WIB</li>
+        </div>
+       </section> -->
+
+
+       <!-- footer -->     
+          <div class="footer-atas bg-dark" style="padding-top: 50px;">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-4 m-auto">
+                  <img src="assets/images/logonav.png" alt="" style="width: 100px; padding-bottom: 2rem;">
+                  <p>Kedai Uncle Muthu, tempat makan modern dan kekinian dengan fasilitas lengkap dan pelayanan ramah</p>
+                  <div class="link-sosmed py-2">
+                  <a href="https://www.instagram.com/kedai__unclemuthu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="ri-instagram-fill" style="color: rgb(190, 190, 190);"></i></a>
+                  <a href="http://www.youtube.com/@KedaiUncleMuthu"><i class="ri-youtube-fill" style="color: rgb(190, 190, 190);"></i></a>
+                  <a href="https://www.tiktok.com/@kedaiunclemuthu_?is_from_webapp=1&sender_device=pc" style="color: rgb(190, 190, 190);"><i class="ri-tiktok-fill"></i></a>
+                  </div>
+                </div>
+                <div class="col-lg-3 ms-auto">
+                  <h6 class="text-white mb-4">HUBUNGI</h6>
+                  <p class="mb-1">+62 8810 2388 6476
+                  </p>
+                  <p class="mb-1">unclemuthukedai@gmail.com</p>
+                  <p class="mb-0">Jl. Peta (arah unper), Kota Tasikmalaya.</p>
+                </div>
+                <div class="col-lg-3">
+                  <h6 class="text-white mb-4">BUKA SETIAP HARI</h6>
+                  <p class="mb-1">Pukul 07.00 - 21.00 WIB</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bawah bg-dark" style="border-top: 1px solid #fff;">
+            <div class="container">
+              <div class="row">
+                <div class="col-auto ms-5">
+                  <p class="mb-0 py-2">&copy; 2024 kedaiunclemuthu.biz.id by KEDAI UNCLE MUTHU | All rights reserved</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
